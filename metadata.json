@@ -1,0 +1,6 @@
+{
+  "name": "JMD ICAO-MET Compliance & Validation Suite",
+  "description": "Operational compliance manual, bilingual English/Arabic section instructions, and ICAO Annex 3 / PANS-MET / WMO SYNOP report validator for the Jordan Meteorological Department.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#173D63"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B7AD4"/>
+      <stop offset="100%" stop-color="#1D5FA7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="4"/>
+  <!-- ICAO Compliance Shield -->
+  <path d="M256 76 L396 128 V248 C396 340 335 408 256 440 C177 408 116 340 116 248 V128 Z" fill="url(#shield)" stroke="#7DD3FC" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Inner Radar / Compass Arc -->
+  <circle cx="256" cy="248" r="82" fill="none" stroke="#E0F2FE" stroke-opacity="0.28" stroke-width="6"/>
+  <!-- Verification Checkmark -->
+  <path d="M198 250 L238 290 L318 206" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- JMD Bar -->
+  <rect x="196" y="346" width="120" height="16" rx="8" fill="#7DD3FC" fill-opacity="0.9"/>
+</svg>
